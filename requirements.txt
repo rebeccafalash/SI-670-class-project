@@ -6,3 +6,4 @@ seaborn
 pypdf
 jupyter
 ipykernel
+xgboost
